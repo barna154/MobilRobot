@@ -21,8 +21,8 @@ class Megoldas : public rclcpp::Node
 public:
   Megoldas() : Node("megoldas")
   {
-    declare_parameter("max_speed", 0.4);       // [m/s]
-    declare_parameter("min_speed", 0.1);       // [m/s]
+    declare_parameter("max_speed", 0.8);       // [m/s]
+    declare_parameter("min_speed", 0.2);       // [m/s]
     declare_parameter("steering_gain", 1.5);   // a rés iranyaba kormanyzas erositese
     declare_parameter("bubble_radius", 0.4);   // robot fele szelessege + raghagyas [m]
     declare_parameter("free_threshold", 0.6);  // ennel kozelebbi sugar nem szabad [m]
