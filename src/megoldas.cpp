@@ -29,7 +29,7 @@ public:
     declare_parameter("stop_distance", 0.2);   // ennel kozelebb elore megall/hatrál [m]
     declare_parameter("center_gain", 1.2);     // folyoson kozepre huzas erositese (0 = ki)
     declare_parameter("reverse_speed", -0.2); // hatrálas sebessege elakadaskor (0 = ki) [m/s]
-    declare_parameter("open_dist", 1);       // oldalt ennel messzebb nincs fal = nyilas [m]
+    declare_parameter("open_dist", 1.0);       // oldalt ennel messzebb nincs fal = nyilas [m]
     declare_parameter("reverse_time", 2.1);    // meddig hatral elakadas utan [s]
     declare_parameter("reverse_blind", 0.0);   // 1.0 = akkor is hatral, ha a lidar nem lat hatrafele (VESZELYES)
     declare_parameter("turn_front", 2.0);      // ha elore ennel kozelebb van fal + oldalt nyilas -> befordul [m]
